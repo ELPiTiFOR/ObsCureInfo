@@ -10,6 +10,7 @@ HEAD = \
 	src/item/item.h \
 	src/item/map_id.h \
 	src/item/document_id.h \
+	src/obscure_paths/obscure_paths.h \
 
 CFLAGS = -std=c99 #-g
 
@@ -20,6 +21,7 @@ SRC = \
 	src/item/item_lists.c \
 	src/item/map_id.c \
 	src/item/document_id.c \
+	src/obscure_paths/obscure_paths.c \
 
 OBJ = ${SRC:.c=.o}
 
